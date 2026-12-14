@@ -1,0 +1,52 @@
+:root{--fondo:#060810;--sup:#0b0e16;--sup2:#111827;--linea:#1e2d4a;--texto:#e2e8f0;--texto-2:#cbd5e1;--texto-3:#94a3b8;
+--acento:#38bdf8;--acento-2:#c084fc;--radio:14px;--ancho:1080px;
+--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font-family:var(--sans);font-size:1.0625rem;line-height:1.65;color:var(--texto-2);background:var(--fondo)}
+a{color:var(--acento);text-underline-offset:.18em}
+:focus-visible{outline:3px solid var(--acento-2);outline-offset:3px;border-radius:4px}
+h1,h2,h3{color:var(--texto);line-height:1.15;margin:0 0 .6rem;letter-spacing:-.01em}
+h1{font-family:var(--mono);font-size:clamp(2.6rem,7vw,4.2rem);font-weight:800}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:800}
+h3{font-size:1.1rem;font-weight:700}
+p{margin:0 0 1rem}
+.contenedor{width:min(var(--ancho),100% - 2.5rem);margin-inline:auto}
+.salto{position:absolute;left:1rem;top:-4rem;z-index:100;background:var(--texto);color:var(--fondo);padding:.6rem 1rem;border-radius:8px}
+.salto:focus{top:1rem}
+.cabecera{position:sticky;top:0;z-index:20;background:rgba(6,8,16,.9);border-bottom:1px solid var(--linea);backdrop-filter:blur(8px)}
+.cabecera .contenedor{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:60px}
+.marca{font-family:var(--mono);font-weight:800;color:var(--texto);text-decoration:none;display:inline-flex;gap:.5rem;align-items:center}
+.marca img{width:28px;height:28px}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:.2rem;flex-wrap:wrap}
+.nav a{display:inline-block;padding:.4rem .65rem;border-radius:8px;color:var(--texto-3);text-decoration:none;font-size:.9rem;font-weight:600}
+.nav a:hover{background:var(--sup2);color:var(--texto)}
+.portada{padding:clamp(3rem,7vw,5rem) 0 2.5rem;background:radial-gradient(50rem 22rem at 85% -10%,color-mix(in srgb,var(--acento) 18%,transparent),transparent 70%)}
+.antetitulo{font-family:var(--mono);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--acento);margin-bottom:.6rem}
+.entradilla{font-size:1.2rem;color:var(--texto-2);max-width:46rem}
+.pastilla{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--mono);font-size:.85rem;color:var(--texto);background:var(--sup2);border:1px solid var(--linea);padding:.35rem .8rem;border-radius:999px}
+.pastilla svg{width:14px;height:14px}
+.cifras{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-top:2rem}
+.cifra{background:var(--sup);border:1px solid var(--linea);border-radius:var(--radio);padding:1rem 1.1rem}
+.cifra b{display:block;font-family:var(--mono);font-size:1.9rem;color:var(--texto)}
+.cifra span{font-size:.92rem;color:var(--texto-3)}
+section{padding:3.2rem 0;border-top:1px solid var(--linea)}
+.alt{background:var(--sup)}
+.intro{max-width:46rem}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:1.4rem}
+.tarjeta{background:var(--sup2);border:1px solid var(--linea);border-radius:var(--radio);padding:1.1rem 1.2rem}
+.tarjeta h3{color:var(--acento)}
+.tarjeta p{margin:0;font-size:.97rem}
+.pasos{list-style:none;margin:1.4rem 0 0;padding:0;display:grid;gap:.75rem}
+.pasos li{display:grid;grid-template-columns:4.5rem 1fr;gap:1rem;align-items:start;background:var(--sup2);border:1px solid var(--linea);border-radius:var(--radio);padding:.9rem 1.1rem}
+.pasos b{font-family:var(--mono);color:var(--acento);font-size:1.1rem}
+.pasos strong{color:var(--texto)}
+.no{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem}
+.no li{padding-left:1.6rem;position:relative}
+.no li::before{content:"✕";position:absolute;left:0;color:var(--acento-2);font-weight:700}
+.aviso{border-left:3px solid var(--acento-2);background:var(--sup2);padding:1rem 1.2rem;border-radius:0 var(--radio) var(--radio) 0;max-width:46rem}
+.pie{padding:2.4rem 0 3rem;border-top:1px solid var(--linea);font-size:.92rem;color:var(--texto-3)}
+.pie p{margin:.3rem 0}
+.cc{font-family:var(--mono);color:var(--texto)}
+@media (max-width:640px){.nav{display:none}.pasos li{grid-template-columns:1fr}}
